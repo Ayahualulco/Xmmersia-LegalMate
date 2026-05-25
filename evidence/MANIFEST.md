@@ -17,9 +17,20 @@ This manifest lists every artifact in the `evidence/` folder, with its commit da
 
 ---
 
-## Entries to add in the 2026-04-30 refresh
+## Entries committed in the 2026-05-25 refresh
 
-The following items should be added to the `evidence/` folder as part of this refresh. Filenames should follow the pattern `YYYY-MM-DD-descriptive-name.{png|pdf}` so that file ordering matches chronology.
+| File | Date Committed | Description | Source / URL |
+|------|----------------|-------------|--------------|
+| `2026-05-25-portal-home.png` | 2026-05-25 | Public home page (logged-out) at xmmersia.com — "Welcome to Xmmersia." Shows the Xmmersia wordmark and logo, the ecosystem tagline, the Agent du Jour (Lumière), and public Substack/LinkedIn/X links. Primary service-mark specimen: the mark as consumers first encounter it. | https://xmmersia.com — captured 2026-05-25 |
+| `2026-05-25-training-hub.png` | 2026-05-25 | The Training Hub service surface. Shows the Xmmersia mark in the header and describes the service ("Gaston creates your worksheets, Lumière grades your work"). Corroborates use of the mark on a functioning service. | https://xmmersia.com (Training Hub) — captured 2026-05-25 |
+
+---
+
+## Entries to add in the 2026-04-30 refresh — SUPERSEDED 2026-05-25
+
+> **Superseded note (2026-05-25):** This was a planning table, never executed as written. On 2026-05-25 the scope was deliberately narrowed to two public-facing service-mark specimens (recorded in the "Entries committed in the 2026-05-25 refresh" section above). The internal artifacts originally listed below — `l-atelier.png`, `master-status.pdf`, and the logged-in interior hub views (`le-bilan.png`, `themyscira.png`) — were intentionally **excluded** from this public repository. Rationale: (1) this repo is public, and those artifacts expose internal architecture and roadmap; (2) internal design-archive and conceptual material is weak trademark evidence, which rewards the mark *in genuine commercial use* over internal documents. `public-repos-list.png` remains a valid future addition but was not captured in this pass. The table below is retained unchanged for historical record.
+
+The following items were originally planned for this refresh. Filenames follow the pattern `YYYY-MM-DD-descriptive-name.{png|pdf}` so that file ordering matches chronology.
 
 | File | Description | Source |
 |------|-------------|--------|
