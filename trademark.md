@@ -3,7 +3,7 @@
 **Brand Protection Guide for the Xmmersia™ Mark**
 
 **Owner:** Marc Santugini
-**Last Updated:** April 30, 2026
+**Last Updated:** November 26, 2026
 **Repository:** https://github.com/Ayahualulco/Xmmersia-LegalMate
 
 ---
@@ -71,7 +71,7 @@ These names identify components that are publicly under construction, with code 
 |------|--------|
 | OL-E | In development |
 | Le Crawler | Internal intelligence-gathering utility used by the career-data pipeline; not a user-facing Mate |
-| Le Préparateur | Public repository, utility tool live |
+| Le Préparateur | Private repository, utility tool live |
 | LLM-Switchboard | Public repository, library |
 | PersonalAssistantRole | Public repository, library |
 

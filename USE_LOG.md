@@ -98,6 +98,11 @@ Continuous-use refresh deliverables committed to `Xmmersia-LegalMate`:
 
 Portal footer updated to display `© 2025-2026 Marc Santugini · Xmmersia™`.
 
+### 2026-11-26 — COMPLIANCE.md hosting and repository-visibility corrections
+Two clarifying corrections (the earlier entries above stay as written):
+- **Hosting (finding #118).** The fleet moved from Render (agents) and Vercel (Portal) to a Hetzner VPS managed with Coolify on 2026-06-22, executing the 2026-04-06 plan above. `COMPLIANCE.md` sections 2.2, 4.3 and 5 now name Hetzner/Coolify for agents, Portal, operational logs and API-key environment variables; the log retention window is marked for confirmation. Document Date set to 2026-11-26.
+- **Le Préparateur visibility (finding #119).** `Xmmersia-LePreparateur` is now a private repository, correcting the 2026-04-28 entry. The public Xmmersia repositories are AgentCore, HubCore, LegalMate, LLM-Switchboard and PersonalAssistantRole. `COMPLIANCE.md` section 6 and `trademark.md` section 2.2 updated to match.
+
 ---
 
 ## How New Entries Are Added

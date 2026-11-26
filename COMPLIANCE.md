@@ -7,7 +7,7 @@ This document records the data-handling and compliance posture of the Xmmersia�
 This is a **statement of design and intent**, not a guarantee of any particular regulatory outcome. Compliance with any specific regulation depends on the institutional context in which Xmmersia is deployed, and that institution's own policies and counsel govern.
 
 **Owner:** Marc Santugini
-**Document Date:** April 30, 2026
+**Document Date:** November 26, 2026
 **Repository:** https://github.com/Ayahualulco/Xmmersia-LegalMate
 
 ---
@@ -46,8 +46,7 @@ The Xmmersia agents access UVA Box exclusively through OAuth 2.0, scoped to the 
 
 Student-identifiable data is **not stored** in:
 
-- The Render infrastructure where agents run (agents are stateless with respect to student data; persistence is to UVA Box).
-- The Vercel infrastructure where the Portal runs.
+- The Hetzner VPS, managed with Coolify, where both the agents and the Portal run (since 2026-06-22). Agents are stateless with respect to student data; persistence is to UVA Box.
 - The GitHub repositories under the Ayahualulco organization.
 - The Supabase institutional-memory database (which records development decisions and architectural state, not student data).
 - Any local development machine (except as transiently cached during a request).
@@ -109,7 +108,7 @@ For the Diana agent, the design rule is explicit: the Box file is the source of 
 
 ### 4.3 Logs
 
-Operational logs (request timing, error traces) are retained on Render and Vercel per those services' default retention. These logs do not include student-identifiable content beyond what is necessary for debugging, and they are reviewed and minimized when student data is detected.
+Operational logs (request timing, error traces) are container logs that Docker and Coolify keep on disk on the Hetzner VPS that hosts the agents and the Portal. Retention period: **[TO CONFIRM — Marc: the Coolify/Docker log retention window on the VPS has not yet been recorded]**. These logs do not include student-identifiable content beyond what is necessary for debugging, and they are reviewed and minimized when student data is detected.
 
 ---
 
@@ -124,16 +123,16 @@ The Xmmersia™ ecosystem uses LLM services from the following providers, access
 | OpenAI (GPT-4o-mini and others) | Gaston | API content not used for model training |
 | Mistral AI | Le Bureau briefings | API content not used for model training |
 
-API keys are stored in environment variables on Render, Vercel, and locally; never in source control. Keys are rotated when staff with access changes.
+API keys are stored in environment variables managed by Coolify on the Hetzner VPS, and locally; never in source control. Keys are rotated when staff with access changes.
 
 ---
 
 ## 6. Repositories and Visibility
 
-The Xmmersia™ ecosystem maintains 22 active repositories. Of these:
+The Xmmersia™ ecosystem's repositories fall into two groups:
 
-- **6 are public** (AgentCore, HubCore, LegalMate, LePreparateur, LLM-Switchboard, PersonalAssistantRole). These are libraries, foundations, or legal evidence — they do not contain student data, secrets, or institution-specific configuration.
-- **16 are private** (Portal, Diana, Gaston, Lumière, Le Marteau, Le Veilleur, Lucie, Émile, OL-E, Architecture, Cloud, Core, A2AProtocol, DevMate, Crawler, _settings). These contain agent code and infrastructure that is not necessary to expose publicly.
+- **Public:** AgentCore, HubCore, LegalMate, LLM-Switchboard, PersonalAssistantRole. These are libraries, foundations, or legal evidence — they do not contain student data, secrets, or institution-specific configuration.
+- **Private:** all agent, hub, content and infrastructure repositories. These contain agent code, course content and infrastructure that is not necessary to expose publicly.
 
 No repository — public or private — contains student-identifiable data, secrets, or credentials. Secrets are managed exclusively through environment variables in deployment platforms.
 
