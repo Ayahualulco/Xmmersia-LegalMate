@@ -103,6 +103,9 @@ Two clarifying corrections (the earlier entries above stay as written):
 - **Hosting (finding #118).** The fleet moved from Render (agents) and Vercel (Portal) to a Hetzner VPS managed with Coolify on 2026-06-22, executing the 2026-04-06 plan above. `COMPLIANCE.md` sections 2.2, 4.3 and 5 now name Hetzner/Coolify for agents, Portal, operational logs and API-key environment variables; the log retention window is marked for confirmation. Document Date set to 2026-11-26.
 - **Le Préparateur visibility (finding #119).** `Xmmersia-LePreparateur` is now a private repository, correcting the 2026-04-28 entry. The public Xmmersia repositories are AgentCore, HubCore, LegalMate, LLM-Switchboard and PersonalAssistantRole. `COMPLIANCE.md` section 6 and `trademark.md` section 2.2 updated to match.
 
+### 2026-11-26 — COMPLIANCE.md section 4.3 retention line replaced
+The confirmation placeholder in `COMPLIANCE.md` section 4.3 (added by the entry above) was replaced with: "Operational logs are Docker container logs on the Hetzner VPS, managed through Coolify. A fixed retention period is being set and this section will be updated when it is." No retention setting is recorded in the ecosystem's repositories yet; section 4.3 will be updated again when one is set. Document Date unchanged (2026-11-26).
+
 ---
 
 ## How New Entries Are Added

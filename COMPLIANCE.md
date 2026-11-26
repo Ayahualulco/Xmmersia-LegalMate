@@ -108,7 +108,7 @@ For the Diana agent, the design rule is explicit: the Box file is the source of 
 
 ### 4.3 Logs
 
-Operational logs (request timing, error traces) are container logs that Docker and Coolify keep on disk on the Hetzner VPS that hosts the agents and the Portal. Retention period: **[TO CONFIRM — Marc: the Coolify/Docker log retention window on the VPS has not yet been recorded]**. These logs do not include student-identifiable content beyond what is necessary for debugging, and they are reviewed and minimized when student data is detected.
+Operational logs are Docker container logs on the Hetzner VPS, managed through Coolify. A fixed retention period is being set and this section will be updated when it is. These logs do not include student-identifiable content beyond what is necessary for debugging, and they are reviewed and minimized when student data is detected.
 
 ---
 
